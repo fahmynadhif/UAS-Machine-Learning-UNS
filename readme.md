@@ -100,7 +100,7 @@ Berikut ini kelengkapan yang akan dinilai:
 </figure>
 
 ## Luaran
-Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **NIM_NAMA LENGKAP_UTSIF5281-2024.zip**.
+Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **NIM_NAMA LENGKAP_UASML_2025.zip**.
 
 ## Waktu Pengerjaan dan Pengumpulan
 Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Spada.
