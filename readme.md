@@ -76,7 +76,7 @@ Berikut ini kelengkapan yang akan dinilai:
 
 1. [__25 poin__] Implementasi *data preprocessing* (termasuk strategi data augmentation, jika ada) beserta penjelasannya.
 
-2. [__30 poin__] Implementasi arsitektur dan pelatihan model beserta penjelasannya.
+2. [__35 poin__] Implementasi arsitektur dan pelatihan model beserta penjelasannya.
 
 3. [__10 poin__] Visualisasi progress pelatihan (sumbu $x$: epoch, sumbu $y$: training loss dan accoracy)
 
@@ -84,13 +84,12 @@ Berikut ini kelengkapan yang akan dinilai:
 
 
 
-5. [__15 poin__] Jika hasil evaluasi pada CIFAR-10-C menghasilkan angka error rata-rata ($\text{avg-error}$) tertentu, berikut kondisi nilai yang didapatkan:
-    - [__+15 poin__] $0.35 \leq \text{avg-error} < 0.4$
-    - [__+20 poin__] $0.25 \leq \text{avg-error} < 0.35$
-    - [__+25 poin__] $\text{avg-error} < 0.25$
+5. [__20 poin__] Jika hasil evaluasi pada CIFAR-10-C menghasilkan angka error rata-rata ($\text{avg-error}$) tertentu, berikut kondisi nilai yang didapatkan:
+    - [__+10 poin__] $0.35 \leq \text{avg-error} < 0.4$
+    - [__+15 poin__] $0.25 \leq \text{avg-error} < 0.35$
+    - [__+20 poin__] $\text{avg-error} < 0.25$
 
-6. Tidak boleh menggunakan pretrained Model. Build your Architecture from zero to Hero
-7. Boleh menggunakan bantuan AI, tapi paraphrase your code and understand the explanations.
+6. Boleh menggunakan bantuan AI, tapi paraphrase your code and understand the explanations.
    
     Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +10 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.25 dan 0.35).
 
