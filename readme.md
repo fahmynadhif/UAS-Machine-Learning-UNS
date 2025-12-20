@@ -91,7 +91,7 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 
 6. Boleh menggunakan bantuan AI, tapi paraphrase your code and understand the explanations.
    
-    Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +10 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.25 dan 0.35).
+    Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +15 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.25 dan 0.35).
 
 <figure class="image">
     <img src="results_examples2.png" width="600">
