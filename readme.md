@@ -82,7 +82,7 @@ Berikut ini kelengkapan yang akan dinilai:
 
 4. [__10 poin__] Penyajian/visualisasi hasil evaluasi (*accuracy* atau *error*) keseluruhan 
 
-
+$$\mathrm{error} = 1 - \mathrm{accuracy}$$
 
 5. [__20 poin__] Jika hasil evaluasi pada CIFAR-10-C menghasilkan angka error rata-rata ($\text{avg-error}$) tertentu, berikut kondisi nilai yang didapatkan:
     - [__+10 poin__] $0.35 \leq \text{avg-error} < 0.4$
