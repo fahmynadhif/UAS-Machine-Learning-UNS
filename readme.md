@@ -1,4 +1,4 @@
-# Machine Leaerning - Tugas UAS 
+# Machine Learning - Tugas UAS 
 Disusun oleh Muhammad Fahmy Nadhif 
 
 - Tugas individu 
