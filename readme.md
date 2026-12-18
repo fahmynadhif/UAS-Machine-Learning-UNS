@@ -1,4 +1,4 @@
-# Machine Learning - Tugas UAS 
+# Machine Learning - Challenge UAS 
 Disusun oleh Muhammad Fahmy Nadhif 
 
 - Tugas individu 
@@ -70,7 +70,7 @@ x_test, y_test = load_cifar10c(
 ## Kriteria Penilaian
 Tugas Anda adalah membentuk sebuah *deep learning classifier* yang dilatih dengan *training set* dari CIFAR-10, lalu melakukan evaluasi empiris berdasarkan data uji dari CIFAR-10 itu sendiri (`original`) dan seluruh data uji pada CIFAR-10-C (dari `gaussian_noise` hingga `jpeg_compression`). Tingkat severity dari CIFAR-10-C yang digunakan adalah `SEVERITY=5`.
 
-Anda dibebaskan untuk menggunakan strategi pelatihan model apapun, baik *training from scratch* maupun *transfer learning* menggunakan model yang sudah dilakukan pralatih.
+Anda dibebaskan untuk menggunakan strategi pelatihan model apapun, dengan menggunakan *training from scratch* dan **tidak boleh**  menggunakan model yang sudah dilakukan pralatih (pretrained model).
 
 Berikut ini kelengkapan yang akan dinilai:
 
@@ -85,13 +85,15 @@ Berikut ini kelengkapan yang akan dinilai:
 $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 
 5. [__20 poin__] Jika hasil evaluasi pada CIFAR-10-C menghasilkan angka error rata-rata ($\text{avg-error}$) tertentu, berikut kondisi nilai yang didapatkan:
-    - [__+10 poin__] $0.35 \leq \text{avg-error} < 0.4$
-    - [__+15 poin__] $0.25 \leq \text{avg-error} < 0.35$
-    - [__+20 poin__] $\text{avg-error} < 0.25$
+    - [__+10 poin__] $0.30 \leq \text{avg-error} < 0.35$
+    - [__+15 poin__] $0.20 \leq \text{avg-error} < 0.3$
+    - [__+20 poin__] $\text{avg-error} < 0.20$
 
 6. Boleh menggunakan bantuan AI, tapi paraphrase your code and understand the explanations.
+7. Kriteria penilaian nantinya akan di kali dengan 0,3 misal total yang di dapatkan adalah 90 maka 90x0,3 = 27 begitu juga seterusnya.
+8. Boleh bekerja sama dengan teman yang lain tetapi ingat "Similaritas kode diatas 40% dengan salah satu teman atau teman yang lain maka nilainya akan 0".
    
-    Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +15 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.25 dan 0.35).
+    Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +10 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.30 dan 0.35).
 
 <figure class="image">
     <img src="results_examples2.png" width="600">
@@ -99,10 +101,10 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 </figure>
 
 ## Luaran
-Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **NIM_NAMA LENGKAP_UASML_2025.zip**.
+Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **KELAS_NIM_NAMA LENGKAP_UASML_2026.zip**.
 
 ## Waktu Pengerjaan dan Pengumpulan
 Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Spada.
-- Waktu mulai: **Minggu, 21 Desember 2025, 10:00 WIB**
-- Waktu penutupan: **Senin, 22 Desember 2025, 23:59 WIB**
+- Waktu mulai: **Sabtu, 19 Desember 2026, 09:00 WIB**
+- Waktu penutupan: **Sabtu, 19 Desember 2026, 18:00 WIB**
 
