@@ -104,7 +104,7 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **KELAS_NIM_NAMA LENGKAP_UASML_2026.zip**.
 
 ## Waktu Pengerjaan dan Pengumpulan
-Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Spada.
+Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Google Classroom.
 - Waktu mulai: **Sabtu, 19 Desember 2026, 09:00 WIB**
 - Waktu penutupan: **Sabtu, 19 Desember 2026, 18:00 WIB**
 
