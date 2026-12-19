@@ -3,7 +3,7 @@ Disusun oleh Muhammad Fahmy Nadhif
 
 - Tugas individu 
 - Open book/reference. Boleh menggunakan repositori kode dari luar asal disertakan pranala ke sumbernya.
-- Total nilai: 100
+- Total nilai: 100 dengan tambahan nilai UAS 30 poin
 
 
 ## Tantangan: Creating Robust Classifier
@@ -76,7 +76,7 @@ Berikut ini kelengkapan yang akan dinilai:
 
 1. [__25 poin__] Implementasi *data preprocessing* (termasuk strategi data augmentation, jika ada) beserta penjelasannya.
 
-2. [__35 poin__] Implementasi arsitektur dan pelatihan model beserta penjelasannya.
+2. [__35 poin__/__40__] Implementasi arsitektur dan pelatihan model beserta penjelasannya (Gunakan perbandingan CNN, Vision Transformer dan CNN+Transformer untuk mendapatkan bonus +5).
 
 3. [__10 poin__] Visualisasi progress pelatihan (sumbu $x$: epoch, sumbu $y$: training loss dan accoracy)
 
@@ -90,8 +90,9 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
     - [__+20 poin__] $\text{avg-error} < 0.20$
 
 6. Boleh menggunakan bantuan AI, tapi paraphrase your code and understand the explanations.
-7. Kriteria penilaian nantinya akan di kali dengan 0,3 misal total yang di dapatkan adalah 90 maka 90x0,3 = 27 begitu juga seterusnya.
-8. Boleh bekerja sama dengan teman yang lain tetapi ingat "Similaritas kode diatas 40% dengan salah satu teman atau teman yang lain maka nilainya akan 0".
+7. Kriteria penilaian nantinya akan di kali dengan 0,3 misal total yang di dapatkan adalah 90 maka 90x0,3 = 27 begitu juga seterusnya. (Nilai Maksimal jika semua terpenuhi adalah 33)
+8. Boleh bekerja sama dengan teman yang lain tetapi ingat "Similaritas kode diatas 40% (**tidak di hitung library**) dengan salah satu teman atau teman yang lain maka nilainya akan 0".
+9. Tidak ada Toleransi sedikitpun soal keterlambatan, **nilai 0**.
    
     Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +10 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.30 dan 0.35).
 
@@ -104,7 +105,7 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **KELAS_NIM_NAMA LENGKAP_UASML_2026.zip**.
 
 ## Waktu Pengerjaan dan Pengumpulan
-Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Google Classroom.
+Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Google Classroom (12 jam).
 - Waktu mulai: **Sabtu, 19 Desember 2026, 09:00 WIB**
-- Waktu penutupan: **Sabtu, 19 Desember 2026, 18:00 WIB**
+- Waktu penutupan: **Sabtu, 19 Desember 2026, 20:59 WIB**
 
