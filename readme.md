@@ -3,7 +3,7 @@ Disusun oleh Muhammad Fahmy Nadhif
 
 - Tugas individu 
 - Open book/reference. Boleh menggunakan repositori kode dari luar asal disertakan pranala ke sumbernya.
-- Total nilai: 100 dengan tambahan nilai UAS 30 poin
+- Total nilai: 100 dengan tambahan nilai UAS sampai dengan 33 poin
 
 
 ## Tantangan: Creating Robust Classifier
@@ -105,7 +105,7 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 Luaran utama dari tugas ini adalah file jupyter notebook (`*.ipynb`) dan/atau python scripts (`*.py`) berisikan implementasi solusi dari tantangan di atas. Seluruh file utama maupun pendukung (dipersilahkan untuk menyertakan berkas-berkas lain yang dianggap perlu) disimpan dalam file zip dengan format **KELAS_NIM_NAMA LENGKAP_UASML_2026.zip**.
 
 ## Waktu Pengerjaan dan Pengumpulan
-Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Google Classroom (12 jam).
+Tugas ini dikerjakan dalam periode 1 hari, dikumpulkan via platform Google Classroom (14 jam).
 - Waktu mulai: **Sabtu, 19 Desember 2026, 09:00 WIB**
-- Waktu penutupan: **Sabtu, 19 Desember 2026, 20:59 WIB**
+- Waktu penutupan: **Sabtu, 19 Desember 2026, 23:59 WIB**
 
