@@ -91,7 +91,7 @@ $$\mathrm{error} = 1 - \mathrm{accuracy}$$
 
 6. Boleh menggunakan bantuan AI, tapi paraphrase your code and understand the explanations.
 7. Kriteria penilaian nantinya akan di kali dengan 0,3 misal total yang di dapatkan adalah 90 maka 90x0,3 = 27 begitu juga seterusnya. (Nilai Maksimal jika semua terpenuhi adalah 33)
-8. Boleh bekerja sama dengan teman yang lain tetapi ingat "Similaritas kode diatas 40% (**tidak di hitung library**) dengan salah satu teman atau teman yang lain maka nilainya akan 0".
+8. Boleh bekerja sama dengan teman yang lain tetapi ingat "Similaritas kode diatas 50% (**tidak di hitung library**) dengan salah satu teman atau teman yang lain maka nilainya akan 0".
 9. Tidak ada Toleransi sedikitpun soal keterlambatan, **nilai 0**.
    
     Diagram batang di bawah ini merupakan contoh hasil yang akan mendapatkan skor +10 poin (error rata-rata dari `gaussian_noise` hingga `jpeg_compression` di antara 0.30 dan 0.35).
